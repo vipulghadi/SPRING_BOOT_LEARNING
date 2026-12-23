@@ -1,0 +1,17 @@
+
+app.greetMessage=Hello,welcome to applicaion
+spring.application.name=CRUS
+spring.application.greetMessage=Hello Weepul
+
+
+
+spring.datasource.url=jdbc:postgresql://db.kkhhqbviqjyzerrumpyk.supabase.co:5432/postgres?sslmode=require
+spring.datasource.username=postgres
+spring.datasource.password=SPRINGBOOT@1234567890
+
+
+spring.datasource.driver-class-name=org.postgresql.Driver
+
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.format_sql=true
+spring.jpa.hibernate.ddl-auto=update

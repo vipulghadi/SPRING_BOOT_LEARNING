@@ -1,10 +1,8 @@
 package tech.one_day.Test.controller;
 
+import org.springframework.beans.factory.annotation.Value;
 import tech.one_day.Test.dto.StudentRequestDto;
 import tech.one_day.Test.dto.StudentResponseDto;
-import tech.one_day.Test.entity.StudentEntity;
-import tech.one_day.Test.repository.StudentRepository;
-
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 import tech.one_day.Test.service.StudentService;
@@ -15,10 +13,20 @@ import java.util.List;
 @RequestMapping("/api/students")
 public class StudentController {
 
+
     private final StudentService studentService;
 
-    public StudentController(StudentService studentService) {
+
+    public StudentController(StudentService studentService ) {
         this.studentService = studentService;
+
+    }
+
+    @GetMapping("/greet")
+
+    public ResponseEntity<String>greet(){
+
+        return ResponseEntity.ok("okay");
     }
 
 
